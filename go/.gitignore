@@ -1,0 +1,11 @@
+/.env
+/.playwright-cli
+/bin
+/dist
+/node_modules
+/seed-users.toml
+/static/css/*
+!/static/css/.gitkeep
+/static/js/*
+!/static/js/.gitkeep
+/tmp
